@@ -1,0 +1,14 @@
+C:\Users\Borde\OneDrive\Pulpit\Courses\C#\Library Manager\LibraryManager\bin\Debug\net10.0\LibraryManager.exe
+C:\Users\Borde\OneDrive\Pulpit\Courses\C#\Library Manager\LibraryManager\bin\Debug\net10.0\LibraryManager.deps.json
+C:\Users\Borde\OneDrive\Pulpit\Courses\C#\Library Manager\LibraryManager\bin\Debug\net10.0\LibraryManager.runtimeconfig.json
+C:\Users\Borde\OneDrive\Pulpit\Courses\C#\Library Manager\LibraryManager\bin\Debug\net10.0\LibraryManager.dll
+C:\Users\Borde\OneDrive\Pulpit\Courses\C#\Library Manager\LibraryManager\bin\Debug\net10.0\LibraryManager.pdb
+C:\Users\Borde\OneDrive\Pulpit\Courses\C#\Library Manager\LibraryManager\obj\Debug\net10.0\LibraryManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Borde\OneDrive\Pulpit\Courses\C#\Library Manager\LibraryManager\obj\Debug\net10.0\LibraryManager.AssemblyInfoInputs.cache
+C:\Users\Borde\OneDrive\Pulpit\Courses\C#\Library Manager\LibraryManager\obj\Debug\net10.0\LibraryManager.AssemblyInfo.cs
+C:\Users\Borde\OneDrive\Pulpit\Courses\C#\Library Manager\LibraryManager\obj\Debug\net10.0\LibraryManager.csproj.CoreCompileInputs.cache
+C:\Users\Borde\OneDrive\Pulpit\Courses\C#\Library Manager\LibraryManager\obj\Debug\net10.0\LibraryManager.dll
+C:\Users\Borde\OneDrive\Pulpit\Courses\C#\Library Manager\LibraryManager\obj\Debug\net10.0\refint\LibraryManager.dll
+C:\Users\Borde\OneDrive\Pulpit\Courses\C#\Library Manager\LibraryManager\obj\Debug\net10.0\LibraryManager.pdb
+C:\Users\Borde\OneDrive\Pulpit\Courses\C#\Library Manager\LibraryManager\obj\Debug\net10.0\LibraryManager.genruntimeconfig.cache
+C:\Users\Borde\OneDrive\Pulpit\Courses\C#\Library Manager\LibraryManager\obj\Debug\net10.0\ref\LibraryManager.dll
